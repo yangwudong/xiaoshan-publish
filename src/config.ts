@@ -10,6 +10,6 @@ export const commonHeaders: RawAxiosRequestHeaders = {
 export const newsTasksConfig = {
   reading: 8,
   commenting: 5,
-  liking: 8,
+  liking: 10,
   sharing: 5,
 };
